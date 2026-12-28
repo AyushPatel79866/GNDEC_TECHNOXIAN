@@ -19,6 +19,8 @@ maze-solver/v1-rp2040/code/host_test/sim.exe
 /Activity Report.pdf
 /.gitignore.txt
 /platformio.ini
+/WhatsApp Image *.jpeg
+/Handover_Letter_ELC_TechnoXian.docx
 
 # OS / Editor
 .DS_Store
